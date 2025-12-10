@@ -1,0 +1,8 @@
+FirstName = input("Enter First Name:")
+LastName = input("Enter Last Name:")
+Address = input("Enter Address:")
+StateCode = input("Enter State Code:")
+PostalCode = input("Enter Postal Code:")
+print(FirstName + " " + LastName)
+print(Address)
+print(StateCode + " " + PostalCode)
